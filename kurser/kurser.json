@@ -8,7 +8,7 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-11-27",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 },
 {
 "isin": "IE000563TYB5",
@@ -19,7 +19,7 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-11-25",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 },
 {
 "isin": "IE00BNNLSN94",
@@ -30,7 +30,7 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-11-25",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 },
 {
 "isin": "SE0007074166",
@@ -41,7 +41,7 @@
 "dkk_pr_enhed": 0.6668183440399714,
 "kursdato": "2026-11-27",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 },
 {
 "isin": "SE0028778431",
@@ -52,7 +52,7 @@
 "dkk_pr_enhed": 7.4737,
 "kursdato": "2026-11-26",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 },
 {
 "isin": "US83406F1021",
@@ -63,6 +63,6 @@
 "dkk_pr_enhed": 6.820936387697363,
 "kursdato": "2026-11-27",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-27T21:48:49Z"
+"hentet": "2026-11-28T21:48:08Z"
 }
 ]
