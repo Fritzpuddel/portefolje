@@ -3,66 +3,66 @@
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 238.2,
+"kurs": 249.0,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-11-30",
+"kursdato": "2026-12-01",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 174.18,
+"kurs": 176.47,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-11-27",
+"kursdato": "2026-11-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 252.2,
+"kurs": 258.49,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-11-27",
+"kursdato": "2026-11-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 },
 {
 "isin": "SE0007074166",
 "papir": "Nanexa AB",
 "ticker": "NANEXA",
-"kurs": 9.8,
+"kurs": 9.65,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6653846153846155,
-"kursdato": "2026-11-30",
+"dkk_pr_enhed": 0.6675330475169704,
+"kursdato": "2026-12-01",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 },
 {
 "isin": "SE0028778431",
 "papir": "Nordnet Germany A",
 "ticker": "NORDNET GERMANY A",
-"kurs": 10.16,
+"kurs": 10.13,
 "valuta": "EUR",
-"dkk_pr_enhed": 7.4737,
-"kursdato": "2026-11-27",
+"dkk_pr_enhed": 7.4736,
+"kursdato": "2026-11-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 13.48,
+"kurs": 13.85,
 "valuta": "USD",
-"dkk_pr_enhed": 6.8602900679273,
-"kursdato": "2026-11-30",
+"dkk_pr_enhed": 6.852205005959475,
+"kursdato": "2026-12-01",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-11-30T21:48:15Z"
+"hentet": "2026-12-01T21:45:12Z"
 }
 ]
