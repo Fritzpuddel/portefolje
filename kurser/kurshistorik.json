@@ -2955,6 +2955,20 @@
 },
 {
 "dato": "2026-12-01",
+"isin": "IE000563TYB5",
+"kurs": 178.64,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0
+},
+{
+"dato": "2026-12-01",
+"isin": "IE00BNNLSN94",
+"kurs": 264.06,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0
+},
+{
+"dato": "2026-12-01",
 "isin": "SE0007074166",
 "kurs": 9.65,
 "valuta": "SEK",
@@ -2962,9 +2976,37 @@
 },
 {
 "dato": "2026-12-01",
+"isin": "SE0028778431",
+"kurs": 10.21,
+"valuta": "EUR",
+"dkk_pr_enhed": 7.4737
+},
+{
+"dato": "2026-12-01",
 "isin": "US83406F1021",
 "kurs": 13.85,
 "valuta": "USD",
 "dkk_pr_enhed": 6.852205005959475
+},
+{
+"dato": "2026-12-02",
+"isin": "GB00BZ3CNK81",
+"kurs": 246.2,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0
+},
+{
+"dato": "2026-12-02",
+"isin": "SE0007074166",
+"kurs": 9.83,
+"valuta": "SEK",
+"dkk_pr_enhed": 0.665603847524047
+},
+{
+"dato": "2026-12-02",
+"isin": "US83406F1021",
+"kurs": 13.78,
+"valuta": "USD",
+"dkk_pr_enhed": 6.884119380987473
 }
 ]
