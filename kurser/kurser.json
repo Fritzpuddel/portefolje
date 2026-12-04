@@ -3,34 +3,34 @@
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 244.4,
+"kurs": 245.6,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-03",
+"kursdato": "2026-12-04",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 179.04,
+"kurs": 180.08,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-02",
+"kursdato": "2026-12-03",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 261.84,
+"kurs": 266.7,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-02",
+"kursdato": "2026-12-03",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 },
 {
 "isin": "SE0007074166",
@@ -38,10 +38,10 @@
 "ticker": "NANEXA",
 "kurs": 9.52,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6659211405658276,
-"kursdato": "2026-12-03",
+"dkk_pr_enhed": 0.6651032395870415,
+"kursdato": "2026-12-04",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 },
 {
 "isin": "SE0028778431",
@@ -49,20 +49,20 @@
 "ticker": "NORDNET GERMANY A",
 "kurs": 10.31,
 "valuta": "EUR",
-"dkk_pr_enhed": 7.4734,
-"kursdato": "2026-12-02",
+"dkk_pr_enhed": 7.4733,
+"kursdato": "2026-12-03",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 13.48,
+"kurs": 12.94,
 "valuta": "USD",
-"dkk_pr_enhed": 6.902466057079524,
-"kursdato": "2026-12-03",
+"dkk_pr_enhed": 6.918896398481621,
+"kursdato": "2026-12-04",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-03T21:49:07Z"
+"hentet": "2026-12-04T21:46:02Z"
 }
 ]
