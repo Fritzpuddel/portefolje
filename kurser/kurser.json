@@ -1,68 +1,68 @@
 [
 {
+"isin": "DK0061539921",
+"papir": "Vestas Wind Systems A/S",
+"ticker": "VWS",
+"kurs": 154.8,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0,
+"kursdato": "2026-12-11",
+"kilde": "Nordnet (via Raspberry Pi)",
+"hentet": "2026-12-11T21:45:40Z"
+},
+{
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 262.0,
+"kurs": 244.6,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-10",
+"kursdato": "2026-12-11",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
+"hentet": "2026-12-11T21:45:40Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 174.03,
+"kurs": 169.69,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-09",
+"kursdato": "2026-12-10",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
+"hentet": "2026-12-11T21:45:40Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 255.9,
+"kurs": 249.37,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-09",
+"kursdato": "2026-12-10",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
+"hentet": "2026-12-11T21:45:40Z"
 },
 {
 "isin": "SE0007074166",
 "papir": "Nanexa AB",
 "ticker": "NANEXA",
-"kurs": 9.24,
+"kurs": 9.18,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6629118807929398,
-"kursdato": "2026-12-10",
+"dkk_pr_enhed": 0.6627743050937626,
+"kursdato": "2026-12-11",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
-},
-{
-"isin": "SE0028778431",
-"papir": "Nordnet Germany A",
-"ticker": "NORDNET GERMANY A",
-"kurs": 10.38,
-"valuta": "EUR",
-"dkk_pr_enhed": 7.4742,
-"kursdato": "2026-12-09",
-"kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
+"hentet": "2026-12-11T21:45:40Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 12.65,
+"kurs": 12.74,
 "valuta": "USD",
-"dkk_pr_enhed": 6.885306310456012,
-"kursdato": "2026-12-10",
+"dkk_pr_enhed": 6.908595194085027,
+"kursdato": "2026-12-11",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-10T21:48:41Z"
+"hentet": "2026-12-11T21:45:40Z"
 }
 ]
