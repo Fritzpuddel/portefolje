@@ -3,66 +3,66 @@
 "isin": "DK0061539921",
 "papir": "Vestas Wind Systems A/S",
 "ticker": "VWS",
-"kurs": 154.8,
+"kurs": 153.5,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-11",
+"kursdato": "2026-12-14",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 },
 {
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 244.6,
+"kurs": 242.6,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-11",
+"kursdato": "2026-12-14",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 169.69,
+"kurs": 170.12,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-10",
+"kursdato": "2026-12-11",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 249.37,
+"kurs": 252.84,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-10",
+"kursdato": "2026-12-11",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 },
 {
 "isin": "SE0007074166",
 "papir": "Nanexa AB",
 "ticker": "NANEXA",
-"kurs": 9.18,
+"kurs": 9.16,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6627743050937626,
-"kursdato": "2026-12-11",
+"dkk_pr_enhed": 0.6620378160563256,
+"kursdato": "2026-12-14",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 12.74,
+"kurs": 12.45,
 "valuta": "USD",
-"dkk_pr_enhed": 6.908595194085027,
-"kursdato": "2026-12-11",
+"dkk_pr_enhed": 6.9512739445787615,
+"kursdato": "2026-12-14",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-13T21:45:58Z"
+"hentet": "2026-12-14T21:47:51Z"
 }
 ]
