@@ -3659,5 +3659,33 @@
 "kurs": 13.36,
 "valuta": "USD",
 "dkk_pr_enhed": 6.9890603085554
+},
+{
+"dato": "2026-12-28",
+"isin": "DK0061539921",
+"kurs": 172.45,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0
+},
+{
+"dato": "2026-12-28",
+"isin": "GB00BZ3CNK81",
+"kurs": 273.8,
+"valuta": "DKK",
+"dkk_pr_enhed": 1.0
+},
+{
+"dato": "2026-12-28",
+"isin": "SE0007074166",
+"kurs": 9.93,
+"valuta": "SEK",
+"dkk_pr_enhed": 0.6653936885209419
+},
+{
+"dato": "2026-12-28",
+"isin": "US83406F1021",
+"kurs": 13.15,
+"valuta": "USD",
+"dkk_pr_enhed": 7.000749274140676
 }
 ]
