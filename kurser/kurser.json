@@ -3,23 +3,23 @@
 "isin": "DK0061539921",
 "papir": "Vestas Wind Systems A/S",
 "ticker": "VWS",
-"kurs": 172.45,
+"kurs": 173.35,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-28",
+"kursdato": "2026-12-29",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 },
 {
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 273.8,
+"kurs": 281.4,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-28",
+"kursdato": "2026-12-29",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 },
 {
 "isin": "IE000563TYB5",
@@ -30,7 +30,7 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-12-23",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 },
 {
 "isin": "IE00BNNLSN94",
@@ -41,28 +41,28 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-12-23",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 },
 {
 "isin": "SE0007074166",
 "papir": "Nanexa AB",
 "ticker": "NANEXA",
-"kurs": 9.93,
+"kurs": 10.66,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6653936885209419,
-"kursdato": "2026-12-28",
+"dkk_pr_enhed": 0.6652251290265172,
+"kursdato": "2026-12-29",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 13.15,
+"kurs": 12.78,
 "valuta": "USD",
-"dkk_pr_enhed": 7.000749274140676,
-"kursdato": "2026-12-28",
+"dkk_pr_enhed": 7.011630088163571,
+"kursdato": "2026-12-29",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-28T21:47:38Z"
+"hentet": "2026-12-29T21:49:36Z"
 }
 ]
