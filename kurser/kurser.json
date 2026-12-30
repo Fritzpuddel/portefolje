@@ -3,66 +3,66 @@
 "isin": "DK0061539921",
 "papir": "Vestas Wind Systems A/S",
 "ticker": "VWS",
-"kurs": 173.35,
+"kurs": 172.55,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-29",
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 },
 {
 "isin": "GB00BZ3CNK81",
 "papir": "TORM plc A",
 "ticker": "TRMD A",
-"kurs": 281.4,
+"kurs": 286.0,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-29",
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 181.01,
+"kurs": 181.84,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-23",
+"kursdato": "2026-12-24",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 274.45,
+"kurs": 275.02,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-23",
+"kursdato": "2026-12-24",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 },
 {
 "isin": "SE0007074166",
 "papir": "Nanexa AB",
 "ticker": "NANEXA",
-"kurs": 10.66,
+"kurs": 10.88,
 "valuta": "SEK",
-"dkk_pr_enhed": 0.6652251290265172,
-"kursdato": "2026-12-29",
+"dkk_pr_enhed": 0.6655508568884931,
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 12.78,
+"kurs": 12.7,
 "valuta": "USD",
-"dkk_pr_enhed": 7.011630088163571,
-"kursdato": "2026-12-29",
+"dkk_pr_enhed": 7.0546381051240905,
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-29T21:49:36Z"
+"hentet": "2026-12-30T21:46:34Z"
 }
 ]
