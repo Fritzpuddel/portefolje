@@ -8,7 +8,7 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 },
 {
 "isin": "GB00BZ3CNK81",
@@ -19,29 +19,29 @@
 "dkk_pr_enhed": 1.0,
 "kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 },
 {
 "isin": "IE000563TYB5",
 "papir": "Nordnet Global Indeks 125 DKK",
 "ticker": "Nordnet Global Indeks 125 DKK",
-"kurs": 181.84,
+"kurs": 180.71,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-24",
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 },
 {
 "isin": "IE00BNNLSN94",
 "papir": "Nordnet Teknologi Indeks DKK",
 "ticker": "Nordnet Teknologi Indeks DKK",
-"kurs": 275.02,
+"kurs": 272.72,
 "valuta": "DKK",
 "dkk_pr_enhed": 1.0,
-"kursdato": "2026-12-24",
+"kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 },
 {
 "isin": "SE0007074166",
@@ -52,17 +52,17 @@
 "dkk_pr_enhed": 0.6655508568884931,
 "kursdato": "2026-12-30",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 },
 {
 "isin": "US83406F1021",
 "papir": "SoFi Technologies",
 "ticker": "SOFI",
-"kurs": 12.7,
+"kurs": 12.65,
 "valuta": "USD",
-"dkk_pr_enhed": 7.0546381051240905,
-"kursdato": "2026-12-30",
+"dkk_pr_enhed": 7.062541332073689,
+"kursdato": "2026-12-31",
 "kilde": "Nordnet (via Raspberry Pi)",
-"hentet": "2026-12-30T21:46:34Z"
+"hentet": "2026-12-31T21:48:35Z"
 }
 ]
